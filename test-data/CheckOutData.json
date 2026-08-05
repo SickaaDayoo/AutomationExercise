@@ -1,0 +1,24 @@
+[
+    {
+        "product": ["Blue Top", "Men Tshirt"],
+        "name": "Gege",
+        "card": "123",
+        "cvc": "4567",
+        "exp": "10",
+        "year": "2027",
+        "expected": "message",
+        "run": "yes"
+    },
+
+
+    {
+        "product": ["Men Tshirt"],
+        "name": "Nene",
+        "card": "321",
+        "cvc": "789",
+        "exp": "6",
+        "year": "2028",
+        "expected": "message",
+        "run": "yes"
+    }
+]

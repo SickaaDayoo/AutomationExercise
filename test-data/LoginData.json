@@ -1,0 +1,15 @@
+[
+    {
+        "username": "babaaaa@gmail.com",
+        "password": "baba",
+        "expected": "success",
+        "run": "yes"
+    },
+
+    {
+        "username": "wrongemail@gmail.com",
+        "password": "wrongpass",
+        "expected": "error",
+        "run": "yes"
+    }
+]
